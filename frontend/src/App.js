@@ -37,7 +37,7 @@ const Header = ({ cartItems, onCartToggle }) => {
             <a href="#categories" className="text-gray-600 hover:text-orange-500 transition-colors">Catégories</a>
             <a href="#bestsellers" className="text-gray-600 hover:text-orange-500 transition-colors">Bestsellers</a>
             <a href="#nouveautes" className="text-gray-600 hover:text-orange-500 transition-colors">Nouveautés</a>
-            <a href="#about" className="text-gray-600 hover:text-orange-500 transition-colors">À propos</a>
+            <a href="/about" className="text-gray-600 hover:text-orange-500 transition-colors">À propos</a>
           </nav>
 
           {/* Actions */}
