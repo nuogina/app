@@ -75,7 +75,7 @@ const Header = ({ cartItems, onCartToggle }) => {
               <a href="#categories" className="text-gray-600 hover:text-orange-500 transition-colors py-2">Catégories</a>
               <a href="#bestsellers" className="text-gray-600 hover:text-orange-500 transition-colors py-2">Bestsellers</a>
               <a href="#nouveautes" className="text-gray-600 hover:text-orange-500 transition-colors py-2">Nouveautés</a>
-              <a href="#about" className="text-gray-600 hover:text-orange-500 transition-colors py-2">À propos</a>
+              <a href="/about" className="text-gray-600 hover:text-orange-500 transition-colors py-2">À propos</a>
             </nav>
           </div>
         )}
