@@ -522,8 +522,8 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">Service client</h4>
             <ul className="space-y-2 text-gray-400">
-              <li><a href="#" className="hover:text-orange-500 transition-colors">Livraison & Retours</a></li>
-              <li><a href="#" className="hover:text-orange-500 transition-colors">FAQ</a></li>
+              <li><a href="/shipping" className="hover:text-orange-500 transition-colors">Livraison & Retours</a></li>
+              <li><a href="/faq" className="hover:text-orange-500 transition-colors">FAQ</a></li>
               <li><a href="#" className="hover:text-orange-500 transition-colors">Mentions légales</a></li>
               <li><a href="#" className="hover:text-orange-500 transition-colors">CGV</a></li>
             </ul>
