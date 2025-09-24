@@ -732,6 +732,236 @@ const AboutPage = () => {
   );
 };
 
+// Shipping & Returns Page Component
+const ShippingPage = () => {
+  return (
+    <div className="min-h-screen bg-white">
+      <Header cartItems={0} onCartToggle={() => {}} />
+      
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-12">
+              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                Livraison & <span className="text-orange-500">Retours</span>
+              </h1>
+              <p className="text-xl text-gray-600">
+                Toutes les informations sur notre politique de livraison et retours
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              {/* Livraison */}
+              <Card className="p-8">
+                <CardHeader className="text-center pb-6">
+                  <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Truck className="w-8 h-8 text-orange-500" />
+                  </div>
+                  <CardTitle className="text-2xl">Livraison</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Délais de livraison:</h4>
+                    <ul className="space-y-1 text-gray-600">
+                      <li>• <strong>Dakar:</strong> 2-5 jours ouvrables</li>
+                      <li>• <strong>Régions:</strong> 3-7 jours ouvrables</li>
+                      <li>• <strong>Express Dakar:</strong> 24-48h (frais supplémentaires)</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Frais de livraison:</h4>
+                    <ul className="space-y-1 text-gray-600">
+                      <li>• Gratuite à partir de 50,000 FCFA</li>
+                      <li>• Dakar: 2,000 FCFA</li>
+                      <li>• Régions: 3,500 FCFA</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Nos partenaires logistiques:</h4>
+                    <ul className="space-y-1 text-gray-600">
+                      <li>• Jumia Logistics</li>
+                      <li>• Yobante Express</li>
+                      <li>• Shipsen</li>
+                      <li>• LBC Express</li>
+                    </ul>
+                  </div>
+                </CardContent>
+              </Card>
+
+              {/* Retours */}
+              <Card className="p-8">
+                <CardHeader className="text-center pb-6">
+                  <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <RotateCcw className="w-8 h-8 text-green-500" />
+                  </div>
+                  <CardTitle className="text-2xl">Retours</CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Politique de retour:</h4>
+                    <ul className="space-y-1 text-gray-600">
+                      <li>• 14 jours pour échanger ou retourner</li>
+                      <li>• Produits en état d'origine</li>
+                      <li>• Emballage d'origine conservé</li>
+                      <li>• Étiquettes non retirées</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Processus de retour:</h4>
+                    <ul className="space-y-1 text-gray-600">
+                      <li>1. Contactez notre service client</li>
+                      <li>2. Recevez votre bon de retour</li>
+                      <li>3. Emballez soigneusement le produit</li>
+                      <li>4. Remboursement sous 7-10 jours</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-gray-900 mb-2">Frais de retour:</h4>
+                    <ul className="space-y-1 text-gray-600">
+                      <li>• Gratuit si défaut produit</li>
+                      <li>• 2,000 FCFA si changement d'avis</li>
+                      <li>• Échange gratuit (même valeur)</li>
+                    </ul>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+
+            {/* Contact Section */}
+            <Card className="mt-8 bg-gradient-to-r from-orange-50 to-orange-100 p-8">
+              <div className="text-center">
+                <h3 className="text-2xl font-bold text-gray-900 mb-4">Questions sur votre commande?</h3>
+                <p className="text-gray-600 mb-6">
+                  Notre équipe est là pour vous aider du lundi au vendredi, de 8h à 18h
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <Button className="bg-orange-500 hover:bg-orange-600">
+                    <Phone className="w-4 h-4 mr-2" />
+                    +221 77 000 00 00
+                  </Button>
+                  <Button variant="outline">
+                    <Mail className="w-4 h-4 mr-2" />
+                    contact@marchetok.sn
+                  </Button>
+                </div>
+              </div>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+// FAQ Page Component
+const FAQPage = () => {
+  const faqs = [
+    {
+      question: "Quels sont les délais de livraison?",
+      answer: "Nous livrons en 2-5 jours à Dakar et 3-7 jours dans les autres régions du Sénégal. Pour les commandes express à Dakar, la livraison se fait en 24-48h moyennant des frais supplémentaires."
+    },
+    {
+      question: "Quels moyens de paiement acceptez-vous?",
+      answer: "Nous acceptons plusieurs moyens de paiement: Cash on Delivery (paiement à la livraison), Orange Money, Wave, Free Money et les cartes bancaires. Tous les paiements sont sécurisés."
+    },
+    {
+      question: "Puis-je retourner un produit si je ne suis pas satisfait?",
+      answer: "Oui, vous avez 14 jours pour retourner ou échanger un produit. Le produit doit être en état d'origine avec son emballage et ses étiquettes. Les frais de retour sont gratuits en cas de défaut, sinon 2,000 FCFA."
+    },
+    {
+      question: "Comment puis-je suivre ma commande?",
+      answer: "Après confirmation de votre commande, vous recevrez un SMS avec le numéro de suivi. Vous pouvez également nous contacter sur WhatsApp au +221 77 000 00 00 pour connaître l'état de votre livraison."
+    },
+    {
+      question: "Les frais de livraison sont-ils gratuits?",
+      answer: "La livraison est gratuite pour toute commande de 50,000 FCFA et plus. En dessous, les frais sont de 2,000 FCFA à Dakar et 3,500 FCFA dans les autres régions."
+    },
+    {
+      question: "Puis-je modifier ou annuler ma commande?",
+      answer: "Vous pouvez modifier ou annuler votre commande dans les 2 heures suivant la confirmation. Après ce délai, contactez notre service client pour voir les options disponibles."
+    },
+    {
+      question: "Comment fonctionne le paiement mobile money?",
+      answer: "C'est très simple! Sélectionnez votre opérateur (Orange Money, Wave, ou Free Money), vous recevrez un code USSD à composer sur votre téléphone pour valider le paiement. Le processus est sécurisé et instantané."
+    },
+    {
+      question: "Que faire si je reçois un produit défectueux?",
+      answer: "Contactez-nous immédiatement par WhatsApp ou email avec des photos du produit. Nous organiserons un échange gratuit ou un remboursement complet selon votre préférence."
+    },
+    {
+      question: "Livrez-vous partout au Sénégal?",
+      answer: "Oui, nous livrons dans toutes les régions du Sénégal grâce à nos partenaires logistiques: Jumia Logistics, Yobante Express, Shipsen et LBC Express."
+    },
+    {
+      question: "Comment bénéficier de la réduction newsletter?",
+      answer: "Inscrivez-vous à notre newsletter en bas de page avec votre email. Vous recevrez immédiatement un code de réduction de 10% à utiliser sur votre première commande."
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-white">
+      <Header cartItems={0} onCartToggle={() => {}} />
+      
+      <section className="py-16">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <div className="text-center mb-12">
+              <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+                Questions <span className="text-orange-500">Fréquentes</span>
+              </h1>
+              <p className="text-xl text-gray-600">
+                Trouvez rapidement les réponses à vos questions
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              {faqs.map((faq, index) => (
+                <Card key={index} className="overflow-hidden">
+                  <details className="group">
+                    <summary className="flex items-center justify-between p-6 cursor-pointer hover:bg-gray-50 transition-colors">
+                      <h3 className="font-semibold text-gray-900 pr-4">{faq.question}</h3>
+                      <div className="flex-shrink-0 w-6 h-6 rounded-full bg-orange-100 flex items-center justify-center group-open:bg-orange-500 transition-colors">
+                        <span className="text-orange-500 group-open:text-white text-sm font-bold">+</span>
+                      </div>
+                    </summary>
+                    <div className="px-6 pb-6 text-gray-600 border-t border-gray-100">
+                      <p className="pt-4">{faq.answer}</p>
+                    </div>
+                  </details>
+                </Card>
+              ))}
+            </div>
+
+            {/* Still have questions */}
+            <Card className="mt-12 bg-gradient-to-r from-orange-500 to-orange-600 text-white p-8">
+              <div className="text-center">
+                <h3 className="text-2xl font-bold mb-4">Vous ne trouvez pas votre réponse?</h3>
+                <p className="text-orange-100 mb-6">
+                  Notre équipe est disponible pour répondre à toutes vos questions
+                </p>
+                <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                  <Button className="bg-white text-orange-500 hover:bg-gray-100">
+                    <MessageCircle className="w-4 h-4 mr-2" />
+                    WhatsApp: +221 77 000 00 00
+                  </Button>
+                  <Button variant="outline" className="border-white text-white hover:bg-white hover:text-orange-500">
+                    <Mail className="w-4 h-4 mr-2" />
+                    contact@marchetok.sn
+                  </Button>
+                </div>
+              </div>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
 // Main App Component
 function App() {
   return (
@@ -741,6 +971,8 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/shipping" element={<ShippingPage />} />
+          <Route path="/faq" element={<FAQPage />} />
         </Routes>
       </BrowserRouter>
     </div>
